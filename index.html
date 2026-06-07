@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SalvaMed es la plataforma digital médica que conecta a pacientes y profesionales de la salud en tiempo real. Gestiona tu historial clínico seguro y chatea de inmediato.">
+  <meta name="keywords" content="salud digital, expediente clinico, chat medico, consulta online, salud, bienestar, doctor, paciente">
+  <meta name="author" content="SalvaMed">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="SalvaMed - Tu salud, nuestra prioridad">
+  <meta property="og:description" content="La aplicación médica que redefine el cuidado de tu salud con historiales médicos integrales y comunicación profesional directa.">
+  <meta property="og:image" content="assets/images/logo_salvamed.png">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="SalvaMed - Tu salud, nuestra prioridad">
+  <meta property="twitter:description" content="Historial clínico seguro y chat en tiempo real entre médicos y pacientes. Accede al bienestar del futuro hoy.">
+  
+  <title>SalvaMed - Tu Salud, Nuestra Prioridad</title>
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/images/logo_fondoo.png">
+  
+  <!-- Estilos CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ==========================================
+       Encabezado / Navegación
+       ========================================== -->
+  <header class="header" id="header">
+    <div class="container navbar">
+      <a href="#hero" class="logo-container" id="nav-logo">
+        <img src="assets/images/logo_salvamed.png" alt="SalvaMed Logo" class="logo-img">
+        <span class="logo-text gradient-text">SalvaMed</span>
+      </a>
+
+      <nav>
+        <ul class="nav-menu" id="nav-menu">
+          <li class="nav-item"><a href="#hero" class="nav-link" id="link-hero">Inicio</a></li>
+          <li class="nav-item"><a href="#nosotros" class="nav-link" id="link-about">Quiénes Somos</a></li>
+          <li class="nav-item"><a href="#caracteristicas" class="nav-link" id="link-features">Características</a></li>
+          <li class="nav-item"><a href="#funcionamiento" class="nav-link" id="link-how">¿Cómo Funciona?</a></li>
+          <li class="nav-item"><a href="#faq" class="nav-link" id="link-faq">FAQ</a></li>
+          <li class="nav-item mobile-only"><a href="#descargar" class="btn btn-primary" id="btn-menu-mobile">Obtener App</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#descargar" class="btn btn-primary" id="btn-nav-action">Obtener App</a>
+      </div>
+
+      <button class="hamburger" id="hamburger-menu" aria-label="Abrir menú de navegación">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==========================================
+         Sección Hero (Bienvenida)
+         ========================================== -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal-left">
+          <div class="hero-badge">
+            <span></span> Gran Lanzamiento SalvaMed v1.0
+          </div>
+          <h1 class="hero-title">
+            La Revolución Médica Digital que Estabas Esperando
+          </h1>
+          <p class="hero-description">
+            Bienvenidos al futuro de la medicina móvil. <strong>SalvaMed</strong> es la plataforma inteligente definitiva que conecta pacientes con profesionales de la salud al instante. Controla tu expediente clínico cifrado con seguridad de grado militar y chatea las 24 horas. La salud inteligente está aquí.
+          </p>
+          <div class="hero-buttons">
+            <a href="#descargar" class="btn btn-primary" id="btn-hero-download">Descargar Ahora</a>
+            <a href="#nosotros" class="btn btn-secondary" id="btn-hero-learn">Conocer Lanzamiento</a>
+          </div>
+        </div>
+        
+        <div class="hero-mockup-wrapper reveal-right">
+          <div class="hero-mockup-bg"></div>
+          <div class="mockup-container">
+            <div class="mockup-notch"></div>
+            <!-- Pantalla simuladora que cambia según la interacción -->
+            <div class="mockup-screen" style="background-image: url('assets/images/welcome_screen.png');"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         Sección Quiénes Somos (Nosotros)
+         ========================================== -->
+    <section class="about-section" id="nosotros">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-content reveal-left">
+            <span class="section-subtitle">Quiénes Somos</span>
+            <h2 class="section-title">Revolucionando el Cuidado Médico Digital</h2>
+            <p class="about-text">
+              En <strong>SalvaMed</strong>, creemos que la atención médica debe ser inmediata, segura y transparente. Nacemos con el propósito de derribar las barreras de comunicación entre médicos y pacientes, ofreciendo un entorno digital que prioriza tu bienestar integral.
+            </p>
+            <p class="about-text">
+              A través de nuestra tecnología móvil avanzada, proporcionamos herramientas que permiten un seguimiento clínico continuo, un diagnóstico más ágil y un almacenamiento impecable de tu historial de salud.
+            </p>
+            
+            <div class="values-grid">
+              <div class="value-item">
+                <div class="value-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"/>
+                    <path d="m9 12 2 2 4-4"/>
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="value-title">Confianza Absoluta</h4>
+                  <p class="value-desc">Médicos certificados y validados por nuestro equipo administrativo.</p>
+                </div>
+              </div>
+              <div class="value-item">
+                <div class="value-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="value-title">Privacidad de Datos</h4>
+                  <p class="value-desc">Tus datos médicos se encriptan bajo los más altos estándares internacionales.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="about-stats reveal-right">
+            <div class="stat-card">
+              <span class="stat-number gradient-accent-text">+10K</span>
+              <span class="stat-label">Pacientes Satisfechos</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number gradient-accent-text">+500</span>
+              <span class="stat-label">Médicos Especialistas</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number gradient-accent-text">99.9%</span>
+              <span class="stat-label">Seguridad de Datos</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number gradient-accent-text">24/7</span>
+              <span class="stat-label">Soporte Médico</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         Sección Características (Features)
+         ========================================== -->
+    <section class="features" id="caracteristicas">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-subtitle">Características Clave</span>
+          <h2 class="section-title">Todo lo que Necesitas para tu Salud</h2>
+          <p style="color: var(--color-text-dark);">
+            SalvaMed integra funcionalidades innovadoras y de alta calidad para ofrecer un ecosistema de salud digital robusto y amigable.
+          </p>
+        </div>
+        
+        <div class="features-grid">
+          <!-- Característica 1 - Icono Premium Duo-tono -->
+          <div class="feature-card reveal">
+            <div class="feature-icon-wrapper">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="grad-shield" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#00E3CE" />
+                    <stop offset="100%" stop-color="#3a7bd5" />
+                  </linearGradient>
+                </defs>
+                <!-- Fondo duo-tono translúcido -->
+                <path d="M16 2L6 6v10c0 6.63 4.88 12.06 10 14c5.12-1.94 10-7.37 10-14V6L16 2z" fill="url(#grad-shield)" fill-opacity="0.15" />
+                <!-- Trazo principal -->
+                <path d="M16 4L8 7.2v8.8c0 5.3 3.9 9.6 8 11.2c4.1-1.6 8-5.9 8-11.2V7.2L16 4z" stroke="url(#grad-shield)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M12 15l3 3l5-6" stroke="#00E3CE" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3 class="feature-card-title">Historial Clínico Seguro</h3>
+            <p class="feature-card-desc">
+              Organiza recetas, vacunas, diagnósticos y estudios de laboratorio en un solo expediente seguro y cifrado. Tu información de salud estará siempre disponible cuando más la necesites.
+            </p>
+          </div>
+          
+          <!-- Característica 2 - Icono Premium Duo-tono -->
+          <div class="feature-card reveal" style="transition-delay: 0.1s;">
+            <div class="feature-icon-wrapper">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="grad-chat" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#3a7bd5" />
+                    <stop offset="100%" stop-color="#00E3CE" />
+                  </linearGradient>
+                </defs>
+                <path d="M26 6H6C4.9 6 4 6.9 4 8v14c0 1.1.9 2 2 2h4l4 4l4-4h8c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2z" fill="url(#grad-chat)" fill-opacity="0.15"/>
+                <path d="M26 6H6C4.9 6 4 6.9 4 8v14c0 1.1.9 2 2 2h4l4 4l4-4h8c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2z" stroke="url(#grad-chat)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="10" cy="15" r="1.5" fill="#00E3CE"/>
+                <circle cx="16" cy="15" r="1.5" fill="#00E3CE"/>
+                <circle cx="22" cy="15" r="1.5" fill="#3a7bd5"/>
+              </svg>
+            </div>
+            <h3 class="feature-card-title">Chat Médico en Tiempo Real</h3>
+            <p class="feature-card-desc">
+              Comunícate directamente con tu profesional médico de confianza a través de nuestro chat seguro. Realiza consultas rápidas, comparte estudios y resuelve tus dudas de inmediato.
+            </p>
+          </div>
+          
+          <!-- Característica 3 - Icono Premium Duo-tono -->
+          <div class="feature-card reveal" style="transition-delay: 0.2s;">
+            <div class="feature-icon-wrapper">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="grad-user" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#00E3CE" />
+                    <stop offset="100%" stop-color="#3a7bd5" />
+                  </linearGradient>
+                </defs>
+                <circle cx="16" cy="11" r="5" fill="url(#grad-user)" fill-opacity="0.15" />
+                <circle cx="16" cy="11" r="5" stroke="url(#grad-user)" stroke-width="2.5" stroke-linecap="round" />
+                <path d="M26 27c0-4.4-4.5-8-10-8S6 22.6 6 27" stroke="url(#grad-user)" stroke-width="2.5" stroke-linecap="round" />
+                <path d="M16 19v3M13 22h6" stroke="#00E3CE" stroke-width="2"/>
+              </svg>
+            </div>
+            <h3 class="feature-card-title">Gestión de Perfiles</h3>
+            <p class="feature-card-desc">
+              Vistas diseñadas a medida para médicos y pacientes. Los profesionales obtienen herramientas optimizadas para la gestión y seguimiento, mientras que los pacientes acceden a un panel intuitivo.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         Sección Cómo Funciona (Interactivo)
+         ========================================== -->
+    <section class="how-it-works" id="funcionamiento">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-subtitle">Simplicidad Revolucionaria</span>
+          <h2 class="section-title">Salud Inteligente en 3 Pasos</h2>
+          <p style="color: var(--color-text-dark);">
+            Interactúa con los pasos a continuación para previsualizar la interfaz premium de SalvaMed en tiempo real.
+          </p>
+        </div>
+        
+        <div class="steps-container">
+          <div class="steps-list reveal-left">
+            <!-- Paso 1 -->
+            <div class="step-item active" data-step="1" id="step-1">
+              <div class="step-number">1</div>
+              <div class="step-info">
+                <h3 class="step-title">Descarga e Inicia tu Bienestar</h3>
+                <p class="step-desc">
+                  Descarga SalvaMed de forma gratuita y accede a una bienvenida interactiva diseñada para guiarte en el inicio del cuidado inteligente de tu salud.
+                </p>
+              </div>
+            </div>
+            
+            <!-- Paso 2 -->
+            <div class="step-item" data-step="2" id="step-2">
+              <div class="step-number">2</div>
+              <div class="step-info">
+                <h3 class="step-title">Expediente Clínico en Tiempo Real</h3>
+                <p class="step-desc">
+                  Visualiza gráficos de signos vitales, analíticas y estudios clínicos unificados de forma segura en un panel de control avanzado.
+                </p>
+              </div>
+            </div>
+            
+            <!-- Paso 3 -->
+            <div class="step-item" data-step="3" id="step-3">
+              <div class="step-number">3</div>
+              <div class="step-info">
+                <h3 class="step-title">Telemedicina e Interacción Directa</h3>
+                <p class="step-desc">
+                  Conéctate de inmediato con médicos especialistas a través del chat seguro, comparte tus reportes clínicos y resuelve tus dudas 24/7.
+                </p>
+              </div>
+            </div>
+          </div>
+          
+          <div class="steps-visual reveal-right">
+            <div class="visual-phone-container">
+              <div class="mockup-notch"></div>
+              <!-- Pantalla interactiva que cambia mediante JS -->
+              <div class="visual-screen" id="interactive-screen"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         Sección Preguntas Frecuentes (FAQ)
+         ========================================== -->
+    <section class="faq-section" id="faq">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-subtitle">Preguntas Comunes</span>
+          <h2 class="section-title">Resolviendo tus Dudas</h2>
+          <p style="color: var(--color-text-dark);">
+            Aquí respondemos las dudas más comunes sobre el funcionamiento, seguridad y alcance de SalvaMed.
+          </p>
+        </div>
+        
+        <div class="faq-container reveal">
+          <!-- Pregunta 1 -->
+          <div class="faq-item" id="faq-item-1">
+            <button class="faq-question" id="faq-btn-1" aria-expanded="false">
+              <span>¿Es segura mi información médica?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer" id="faq-ans-1">
+              <p>
+                <strong>Sí, totalmente.</strong> Toda tu información está <strong>cifrada de extremo a extremo</strong> con seguridad militar. Solo tú y los médicos que autorices pueden acceder a tu expediente.
+              </p>
+            </div>
+          </div>
+          
+          <!-- Pregunta 2 -->
+          <div class="faq-item" id="faq-item-2">
+            <button class="faq-question" id="faq-btn-2" aria-expanded="false">
+              <span>¿Cómo conecto con un médico?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer" id="faq-ans-2">
+              <p>
+                <strong>Es instantáneo.</strong> Busca la especialidad que necesitas dentro de la aplicación y chatea directamente con <strong>médicos certificados y validados</strong> por nuestro equipo.
+              </p>
+            </div>
+          </div>
+          
+          <!-- Pregunta 3 -->
+          <div class="faq-item" id="faq-item-3">
+            <button class="faq-question" id="faq-btn-3" aria-expanded="false">
+              <span>¿La aplicación tiene algún costo?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer" id="faq-ans-3">
+              <p>
+                <strong>No, el registro es 100% gratuito</strong> tanto para pacientes como para médicos. Los profesionales independientes establecen sus tarifas de consulta de forma transparente.
+              </p>
+            </div>
+          </div>
+          
+          <!-- Pregunta 4 -->
+          <div class="faq-item" id="faq-item-4">
+            <button class="faq-question" id="faq-btn-4" aria-expanded="false">
+              <span>¿Cómo verifican a los profesionales de la salud?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer" id="faq-ans-4">
+              <p>
+                <strong>Validación rigurosa.</strong> Revisamos manualmente la <strong>cédula profesional, títulos académicos e identidad</strong> de cada médico en un plazo de 48 horas antes de autorizar su perfil.
+              </p>
+            </div>
+          </div>
+
+          <!-- Pregunta 5 -->
+          <div class="faq-item" id="faq-item-5">
+            <button class="faq-question" id="faq-btn-5" aria-expanded="false">
+              <span>¿Cómo puedo exportar mi historial clínico?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer" id="faq-ans-5">
+              <p>
+                <strong>Muy sencillo.</strong> Desde tu perfil en la app, puedes seleccionar el historial clínico, receta o estudio que necesites y exportarlo en <strong>formato PDF</strong> de inmediato para imprimirlo o compartirlo.
+              </p>
+            </div>
+          </div>
+
+          <!-- Pregunta 6 -->
+          <div class="faq-item" id="faq-item-6">
+            <button class="faq-question" id="faq-btn-6" aria-expanded="false">
+              <span>¿Qué hago en caso de una emergencia médica?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer" id="faq-ans-6">
+              <p>
+                <strong>Atención de urgencia.</strong> SalvaMed está diseñado para telemedicina y consultas de salud preventivas o rutinarias. Si experimentas una <strong>emergencia médica grave</strong>, por favor comunícate de inmediato con los servicios locales de urgencias o asiste a la clínica más cercana.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         Sección de Descarga (Call to Action)
+         ========================================== -->
+    <section class="download" id="descargar">
+      <div class="container reveal">
+        <div class="download-box">
+          <h2 class="download-title">Lleva tu Salud al Siguiente Nivel</h2>
+          <p class="download-desc">
+            Disponible para dispositivos iOS y Android de forma gratuita. Regístrate hoy y conecta con un cuidado médico de vanguardia.
+          </p>
+          <div class="download-badges">
+            <a href="#" class="badge-link" id="btn-google-play" aria-label="Descargar en Google Play">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 135 40" width="180" height="54">
+                <rect width="135" height="40" rx="6" fill="#000" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+                <path d="M14 10l12 10-12 10V10z" fill="#00E3CE"/>
+                <path d="M14 10l9 9-9-9z" fill="#3a7bd5"/>
+                <text x="36" y="16" fill="#A5B4FC" font-family="'Outfit', sans-serif" font-size="7" font-weight="600" letter-spacing="0.5">DISPONIBLE EN</text>
+                <text x="36" y="29" fill="#FFF" font-family="'Outfit', sans-serif" font-size="12" font-weight="800">Google Play</text>
+              </svg>
+            </a>
+            <a href="#" class="badge-link" id="btn-app-store" aria-label="Descargar en App Store">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 135 40" width="180" height="54">
+                <rect width="135" height="40" rx="6" fill="#000" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+                <path d="M18 26c-2 0-4-2-4-5s2-5 4-5c1.2 0 2 .5 2.5 1-.8 1-1.3 2.2-1.3 3.5 0 2 1.2 3.5 3 4-.6 1-1.4 1.5-2.2 1.5zm1.5-11.5c.8-.8.8-2 .5-2.7-.8.1-1.8.8-2.2 1.6-.3.8-.2 2 .5 2.7.9-.1 1.7-.7 1.2-1.6z" fill="#FFF"/>
+                <text x="36" y="16" fill="#A5B4FC" font-family="'Outfit', sans-serif" font-size="7" font-weight="600" letter-spacing="0.5">CONSIGUELO EN EL</text>
+                <text x="36" y="29" fill="#FFF" font-family="'Outfit', sans-serif" font-size="12" font-weight="800">App Store</text>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================
+       Pie de Página (Footer)
+       ========================================== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <img src="assets/images/logo_salvamed.png" alt="SalvaMed Logo" class="logo-img">
+          <span class="logo-text gradient-text">SalvaMed</span>
+        </div>
+        <p class="footer-desc">
+          Conectando el ecosistema médico de forma segura e inteligente. Innovación tecnológica dedicada a proteger lo que más importa: tu bienestar y salud.
+        </p>
+      </div>
+      
+      <div>
+        <h4 class="footer-links-title">Enlaces Rápidos</h4>
+        <ul class="footer-links">
+          <li><a href="#hero" class="footer-link">Inicio</a></li>
+          <li><a href="#nosotros" class="footer-link">Quiénes Somos</a></li>
+          <li><a href="#caracteristicas" class="footer-link">Características</a></li>
+          <li><a href="#funcionamiento" class="footer-link">¿Cómo Funciona?</a></li>
+          <li><a href="#faq" class="footer-link">Preguntas Frecuentes</a></li>
+        </ul>
+      </div>
+      
+      <div>
+        <h4 class="footer-links-title">Legal e Información</h4>
+        <ul class="footer-links">
+          <li><a href="#" class="footer-link" id="link-privacy">Políticas de Privacidad</a></li>
+          <li><a href="#" class="footer-link" id="link-terms">Términos y Condiciones</a></li>
+          <li><a href="mailto:soporte@salvamed.com" class="footer-link" id="link-contact">Soporte Técnico</a></li>
+        </ul>
+      </div>
+    </div>
+    
+    <div class="container footer-bottom">
+      <p class="copyright" id="text-copyright">
+        &copy; 2026 SalvaMed. Todos los derechos reservados.
+      </p>
+      <div class="social-links">
+        <a href="#" class="social-icon" aria-label="Facebook">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+        <a href="#" class="social-icon" aria-label="Twitter">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+        </a>
+        <a href="#" class="social-icon" aria-label="LinkedIn">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+</body>
+</html>
